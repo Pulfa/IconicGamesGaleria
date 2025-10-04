@@ -1,0 +1,96 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iconic Games</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text img {
+      width: 180px;
+      margin-bottom: 20px;
+    }
+
+    .hero-img {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-img img {
+      max-width: 300px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Iconic Games</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <img src="img/Logo.png" alt="Logotipo Iconic Games">
+      <h1>Iconic Games</h1>
+      <h2>PlayStation, Xbox, Nintendo y PC Gamer</h2>
+      <p>
+        Somos un negocio especializado en Hardware y Software de Videojuegos.
+        Con más de 5 años de experiencia, vendemos de manera minorista a nuestros clientes con la mejor atención.
+      </p>
+      <p class="direccion">
+        Av. Triunvirato 4548 Local 50, C1431 Cdad. Autónoma de Buenos Aires
+      </p>
+    </div>
+    <div class="hero-img">
+      <img src="img/Foto1.png" alt="Control Gamer">
+    </div>
+  </section>
+
+  <section class="productos-home">
+    <h2>Nuestros Productos</h2>
+    <div class="grid-productos">
+      <div class="card">
+        <img src="img/PS5 Slim.jpg" alt="PlayStation">
+        <h3><a href="ps.html">PlayStation</a></h3>
+      </div>
+      <div class="card">
+        <img src="img/Xbox Series X.jpg" alt="Xbox">
+        <h3><a href="xb.html">Xbox</a></h3>
+      </div>
+      <div class="card">
+        <img src="img/Switch 2.jpg" alt="Nintendo">
+        <h3><a href="ns.html">Nintendo</a></h3>
+      </div>
+      <div class="card">
+        <img src="img/PCG.png" alt="PC Gamer">
+        <h3><a href="pcg.html">PC Gamer</a></h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Derechos Reservados 2025 - Marko Belaich</p>
+  </footer>
+</body>
+</html>
+

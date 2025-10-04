@@ -1,0 +1,89 @@
+<!-- productos.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Iconic Games</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .grid-productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 80px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: bold;
+      color: #2563eb;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .card a:hover {
+      color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Iconic Games</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Nosotros</a></li>
+        <li><a href="productos.html" class="active">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="productos-page">
+    <h1>Productos</h1>
+    <div class="grid-productos">
+      <div class="card">
+        <img src="img/PS.png" alt="PlayStation">
+        <a href="ps.html">PlayStation</a>
+      </div>
+      <div class="card">
+        <img src="img/XB.png" alt="Xbox">
+        <a href="xb.html">Xbox</a>
+      </div>
+      <div class="card">
+        <img src="img/NS.png" alt="Nintendo">
+        <a href="ns.html">Nintendo</a>
+      </div>
+      <div class="card">
+        <img src="img/PCG.png" alt="PC Gamer">
+        <a href="pcg.html">PC Gamer</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Derechos Reservados 2025 - Marko Belaich</p>
+  </footer>
+</body>
+</html>
+
